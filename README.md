@@ -6,7 +6,7 @@
 
 2026-10-13 部署记录：两个扣子生产项目已完成结构预迁移、发布和正式域名验收，分别运行 0.7.0 与平台侧 0.8.0。版本差异、操作过程和验收边界见[实际发布记录](deploy/DEBUGGING_COZE_DEPLOY_2026-10-13.md)。
 
-这是从[同频课堂反馈](https://github.com/bd4rex/tongpin-classroom-feedback)独立简化的项目，采用新的仓库与数据目录。React + Fastify，本地单进程支持 SQLite 和 SSE，多实例使用共享 PostgreSQL 和短请求同步。不调用外部 AI，也不包含通用题库、评分或教务管理。
+这是从[同频课堂反馈](https://github.com/bd4rex/edu_tongpin-classroom-feedback)独立简化的项目，采用新的仓库与数据目录。React + Fastify，本地单进程支持 SQLite 和 SSE，多实例使用共享 PostgreSQL 和短请求同步。不调用外部 AI，也不包含通用题库、评分或教务管理。
 
 ## 课堂流程
 

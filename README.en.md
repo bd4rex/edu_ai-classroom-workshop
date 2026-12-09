@@ -6,7 +6,7 @@ One teacher, one classroom, freely arranged true/false, single-choice, and word-
 
 2026-10-13 deployment record: both production Coze projects completed schema pre-migration, release, and production-domain acceptance, running 0.7.0 and a separate platform-side 0.8.0 respectively. See the [actual release record](deploy/DEBUGGING_COZE_DEPLOY_2026-10-13.en.md) for version differences, execution, and acceptance boundaries.
 
-This independent simplification of [Tongpin Classroom Feedback](https://github.com/bd4rex/tongpin-classroom-feedback) uses its own repository and storage. React + Fastify supports SQLite/SSE for a local single process and shared PostgreSQL/polling for multiple replicas. There are no external AI calls, general question banks, grading, or school administration.
+This independent simplification of [Tongpin Classroom Feedback](https://github.com/bd4rex/edu_tongpin-classroom-feedback) uses its own repository and storage. React + Fastify supports SQLite/SSE for a local single process and shared PostgreSQL/polling for multiple replicas. There are no external AI calls, general question banks, grading, or school administration.
 
 ## Classroom workflow
 
